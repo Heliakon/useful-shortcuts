@@ -7,4 +7,4 @@ Brand icons identify the apps described by the shortcut guide. They belong to th
 - Siri: https://cdsassets.apple.com/live/7WUAS350/images/more-icons/siri-icon.png — Apple's “Use Siri on all your Apple devices” support article. Scaled to 56 × 56 px.
 - Slack: https://a.slack-edge.com/1f40066/marketing/img/nav/logo.svg — Slack Media Kit.
 
-The favicon and the small window, screenshot, clipboard, writing, folder, settings, Notes and document pictograms and the Windows grid mark are local SVG artwork. Assets are bundled with the site; visitors do not need third-party image requests.
+The favicon, the link preview image (`assets/social-preview.jpg`) and the small window, screenshot, clipboard, writing, folder, settings, Notes and document pictograms and the Windows grid mark are local SVG artwork. Assets are bundled with the site; visitors do not need third-party image requests.

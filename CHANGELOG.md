@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1 — 2026-11-27
+
+- Link previews: shared links show the page title, description and a preview image on social media and in chat apps.
+
 ## 1.0 — 2026-11-27
 
 First public release on GitHub Pages.

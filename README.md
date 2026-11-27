@@ -4,7 +4,7 @@ A small guide to useful Mac and Windows 11 keyboard shortcuts, in English, Polis
 
 **Live site:** https://heliakon.github.io/useful-shortcuts/
 
-Version 1.0. See [CHANGELOG.md](CHANGELOG.md).
+Version 1.1. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
