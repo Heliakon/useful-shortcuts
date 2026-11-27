@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="A simple guide to useful Windows 11 keyboard shortcuts.">
+  <title>Windows Shortcuts</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body data-platform="windows">
+  <a class="skip" href="#shortcuts" data-i18n="skip">Skip to shortcuts</a>
+  <header class="topbar" id="top">
+    <div class="wrap topbar-inner">
+      <nav class="platform-nav" aria-label="Computer shortcuts" data-aria="platformNav">
+        <a class="brand platform-link" href="./" aria-label="Mac shortcuts" data-aria="macLabel">
+          <span class="brand-mark" aria-hidden="true">⌘</span>
+          <span class="platform-long">MAC SHORTCUTS</span><span class="platform-short" aria-hidden="true">MAC</span>
+        </a>
+        <a class="brand platform-link" href="./windows.html" aria-label="Windows shortcuts" data-aria="windowsLabel" aria-current="page">
+          <span class="brand-mark windows-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></svg></span>
+          <span class="platform-long">WINDOWS SHORTCUTS</span><span class="platform-short" aria-hidden="true">WINDOWS</span>
+        </a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="print-button" id="print-shortcuts" type="button" aria-label="Print shortcuts" data-aria="printLabel">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 8V3h10v5M7 17H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-3"/><path d="M7 14h10v7H7zM17 11h1"/></svg>
+          <span data-i18n="print">Print</span>
+        </button>
+        <div class="languages" role="group" aria-label="Język / Language / Språk">
+          <button type="button" data-language="pl" lang="pl" aria-label="Polski" aria-pressed="false">PL</button>
+          <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+          <button type="button" data-language="sv" lang="sv" aria-label="Svenska" aria-pressed="false">SV</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap directory" id="shortcuts" aria-labelledby="directory-title">
+    <h1 class="sr-only" id="directory-title" data-i18n="windowsLabel">Windows 11 shortcuts</h1>
+    <div class="cards" id="cards"></div>
+    <noscript><p>Please enable JavaScript to view the shortcuts.</p></noscript>
+  </main>
+</body>
+</html>

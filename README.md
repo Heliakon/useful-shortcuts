@@ -1,0 +1,44 @@
+# Useful Shortcuts
+
+A small guide to useful Mac and Windows 11 keyboard shortcuts, in English, Polish and Swedish.
+
+**Live site:** https://heliakon.github.io/useful-shortcuts/
+
+Version 1.0. See [CHANGELOG.md](CHANGELOG.md).
+
+## Features
+
+- A Mac page with 33 shortcuts and a Windows 11 page with 28 shortcuts, six sections each.
+- English, Polish and Swedish. The site follows your browser's language and remembers a manual choice.
+- Color-coded keys, app icons and a compact print layout.
+- Plain HTML, CSS and JavaScript: no build step, dependencies, tracking or third-party requests.
+
+## Run it locally
+
+Start a local server in the project folder:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000/.
+
+## Editing
+
+- Shortcuts and translations live in `app.js` (`macGroups`, `windowsGroups` and `words`). Give every text a `pl`, `en` and `sv` version.
+- The layout, key colors and print styles live in `styles.css`.
+- Keep all paths relative (`./`), so the site works under any repository name.
+
+[HANDOFF.md](HANDOFF.md) has maintenance notes and checks to run after publishing.
+
+## Host your own copy
+
+Fork the repository. Open **Settings → Pages** and set **Source** to **Deploy from a branch**, branch `main`, folder `/ (root)`.
+
+## License
+
+The code and text are released under the [MIT License](LICENSE).
+
+The app logos in `assets/icons/` (`chrome.svg`, `finder.png`, `siri.png` and `slack.svg`) belong to their owners and are not covered by the MIT License. [ASSET-SOURCES.md](ASSET-SOURCES.md) lists where each one comes from.
+
+This project is not affiliated with or endorsed by Apple, Microsoft, Google or Slack. Mac, macOS, Finder, Siri, Windows, Chrome and Slack are trademarks of their respective owners.
