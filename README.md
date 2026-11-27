@@ -26,10 +26,12 @@ Then open http://localhost:8000/.
 ## Editing
 
 - Shortcuts and translations live in `app.js` (`macGroups`, `windowsGroups` and `words`). Give every text a `pl`, `en` and `sv` version.
+- An optional `note` adds a second line under a shortcut. Use `keysByLanguage` where a keyboard layout differs.
+- In `keys`, `THEN`, `OR` and `HOLD` are display words, not keys. Key names listed in `keyFamilies` (`Command`, `Shift`, `Win`, `SPACE` and others) get their own color.
+- A new section needs an icon in `sectionIcons`.
 - The layout, key colors and print styles live in `styles.css`.
 - Keep all paths relative (`./`), so the site works under any repository name.
-
-[HANDOFF.md](HANDOFF.md) has maintenance notes and checks to run after publishing.
+- For a new release, update the version line above and add an entry to `CHANGELOG.md`.
 
 ## Host your own copy
 
