@@ -18,19 +18,19 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Mac Shortcuts</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=1.2">
+  <script src="./app.js?v=1.2" defer></script>
 </head>
 <body data-platform="mac">
   <a class="skip" href="#shortcuts" data-i18n="skip">Skip to shortcuts</a>
   <header class="topbar" id="top">
     <div class="wrap topbar-inner">
       <nav class="platform-nav" aria-label="Computer shortcuts" data-aria="platformNav">
-        <a class="brand platform-link" href="./" aria-label="Mac shortcuts" data-aria="macLabel" aria-current="page">
+        <a class="brand platform-link" href="./" aria-label="Mac shortcuts" data-aria="macLink" aria-current="page">
           <span class="brand-mark" aria-hidden="true">⌘</span>
           <span class="platform-long">MAC SHORTCUTS</span><span class="platform-short" aria-hidden="true">MAC</span>
         </a>
-        <a class="brand platform-link" href="./windows.html" aria-label="Windows shortcuts" data-aria="windowsLabel">
+        <a class="brand platform-link" href="./windows.html" aria-label="Windows shortcuts" data-aria="windowsLink">
           <span class="brand-mark windows-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></svg></span>
           <span class="platform-long">WINDOWS SHORTCUTS</span><span class="platform-short" aria-hidden="true">WINDOWS</span>
         </a>
@@ -41,15 +41,27 @@
           <span data-i18n="print">Print</span>
         </button>
         <div class="languages" role="group" aria-label="Język / Language / Språk">
-          <button type="button" data-language="pl" lang="pl" aria-label="Polski" aria-pressed="false">PL</button>
-          <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
-          <button type="button" data-language="sv" lang="sv" aria-label="Svenska" aria-pressed="false">SV</button>
+          <button type="button" data-language="pl" lang="pl" aria-label="PL — Polski" aria-pressed="false">PL</button>
+          <button type="button" data-language="en" lang="en" aria-label="EN — English" aria-pressed="true">EN</button>
+          <button type="button" data-language="sv" lang="sv" aria-label="SV — Svenska" aria-pressed="false">SV</button>
         </div>
       </div>
     </div>
   </header>
   <main class="wrap directory" id="shortcuts" aria-labelledby="directory-title">
     <h1 class="sr-only" id="directory-title" data-i18n="macLabel">Mac shortcuts</h1>
+    <div class="filters" role="search">
+      <label for="search" data-i18n="searchLabel">Search shortcuts</label>
+      <input id="search" type="search" autocomplete="off" autocapitalize="none" spellcheck="false">
+      <button class="filter-button" id="favorites-only" type="button" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg>
+        <span data-i18n="favoritesOnly">Favorites only</span>
+      </button>
+      <span class="result-count" id="result-count" role="status"></span>
+      <button class="filter-button" id="show-all" type="button" data-i18n="showAll" hidden>Show all shortcuts</button>
+    </div>
+    <p class="filter-message" id="storage-message" role="status"></p>
+    <p class="filter-message" id="empty-message" role="status"></p>
     <div class="cards" id="cards"></div>
     <noscript><p>Please enable JavaScript to view the shortcuts.</p></noscript>
   </main>
